@@ -8,8 +8,8 @@ through forced captures, a fixed node budget per move (no clock, no
 unseeded randomness), material plus piece-square evaluation. Deterministic:
 the same position always gets the same move.
 
-![](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)
-![](https://make.fun/badge/tiny-checkers-01-run-20261201/impaczynw04312-rgb/tiny-checkers-engine/rank.svg)
-![](https://make.fun/badge/tiny-checkers-01-run-20261201/impaczynw04312-rgb/tiny-checkers-engine/reward.svg)
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/impaczynw04312-rgb/tiny-checkers-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/impaczynw04312-rgb/tiny-checkers-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 
-Bounty: https://make.fun/bounty/tiny-checkers-01-run-20261201
+Bounty: [The strongest checkers engine in 4 KB of Python](https://make.fun/bounty/tiny-checkers-01-run-20261201)
