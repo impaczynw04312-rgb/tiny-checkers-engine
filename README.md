@@ -4,8 +4,9 @@ An original 8x8 English draughts (checkers) engine in one 4 KB Python file
 (`main.py`, standard library only), written for the make.fun gauntlet.
 
 Bitboards with parallel masked-shift move generation, alpha-beta search
-with PVS, late-move reduction, null-move pruning, a transposition table,
-killers/history ordering and quiescence through forced captures. A
+with PVS, late-move reduction and pruning, null-move pruning, a
+transposition table, killers/history ordering and quiescence through
+forced captures. A
 deterministic node budget per move (sized from the position and the nodes
 spent this game and trial, never a clock; iterative deepening stops before
 a depth the budget cannot finish, and nodes saved in decided games are
